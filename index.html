@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Guess Gamet</title>
+</head>
+<body>
+<div class="container">
+    <h2>Guess Game</h2>
+    <label for="level">Choose Level:</label>
+    <select id="level">
+      <option value="easy">Easy (1-10)</option>
+      <option value="medium">Medium (1-50)</option>
+      <option value="hard">Hard (1-100)</option>
+    </select>
+    <button onclick="startGame()">Start Game</button>
+
+    <div id="gameArea" style="display:none;">
+      <p id="info"></p>
+      <input type="number" id="guessInput" placeholder="Enter your guess">
+      <button onclick="checkGuess()">Submit Guess</button>
+      <p id="message"></p>
+      <p id="attemptsLeft"></p>
+    </div>
+  </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
